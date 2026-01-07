@@ -2,10 +2,16 @@ package com.example.bookmanage.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Light theme colors
+val PrimaryLight = Color(0xFF3D5A80)      // Deep blue
+val SecondaryLight = Color(0xFF98C1D9)    // Light blue
+val TertiaryLight = Color(0xFFEE6C4D)     // Warm coral
+val BackgroundLight = Color(0xFFF8F9FA)   // Off-white
+val SurfaceLight = Color(0xFFFFFFFF)      // Pure white
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Dark theme colors
+val PrimaryDark = Color(0xFF98C1D9)       // Light blue
+val SecondaryDark = Color(0xFF3D5A80)     // Deep blue
+val TertiaryDark = Color(0xFFEE6C4D)      // Warm coral
+val BackgroundDark = Color(0xFF1A1A2E)    // Deep navy
+val SurfaceDark = Color(0xFF16213E)       // Navy surface
